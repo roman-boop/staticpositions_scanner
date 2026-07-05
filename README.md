@@ -9,6 +9,7 @@
 
 ## 📱 Соцсети автора:
 Telegram канал: [@crypto_maniacdt](https://t.me/crypto_maniacdt) - свежие новости и обновления
+
 YouTube Academy: [Cryptomaniac Academy](https://www.youtube.com/@cryptomaniac_academy) - обучающие видео по трейдингу и автоматизации
 
 💰 Эксклюзивное предложение для пользователей скрипта:
